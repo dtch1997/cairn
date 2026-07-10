@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Moved into the [arsenal](https://github.com/dtch1997/arsenal) monorepo**
+> (2026-07-10) as [`packages/cairn`](https://github.com/dtch1997/arsenal/tree/main/packages/cairn),
+> history preserved. Install from there:
+> `pip install "git+https://github.com/dtch1997/arsenal#subdirectory=packages/cairn"`.
+> This repo is archived; development continues in arsenal.
+
 # cairn
 
 **A minimal, git-friendly dependency-aware issue graph for coding agents.**
